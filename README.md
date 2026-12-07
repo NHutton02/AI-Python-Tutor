@@ -4,7 +4,7 @@
 - [x] Define tutor scope
 - [x] LLM selection and API integration
 - [x] Prototype interaction
-- [ ] Implement tutoring modules
+- [x] Implement tutoring modules
 - [ ] Tokenization and performance analysis
 - [ ] System evaluation
 - [ ] User interface
@@ -20,3 +20,17 @@
 - Tiktoken
 - Pytest
 - Git and GitHub
+## Running the Application
+
+Activate the virtual environment and run:
+
+python main.py
+
+The application supports automatic intent detection,
+manual tutoring mode selection, multiline code input,
+session-based conversation history, and token usage
+and response time reporting.
+
+## Running Automated Tests
+
+python -m pytest -v

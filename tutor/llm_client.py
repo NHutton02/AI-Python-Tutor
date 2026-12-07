@@ -27,7 +27,7 @@ class LLMClient:
 
         self.history = []
 
-    def send_message(self, user_input):
+    def send_message(self, user_input, module_prompt=""):
         """Send a student message and return the model's response."""
 
         messages = self.history + [
@@ -38,7 +38,7 @@ class LLMClient:
 
         response = self.client.responses.create(
             model=self.model,
-            instructions=SYSTEM_PROMPT,
+            instructions=SYSTEM_PROMPT +"n\n" + module_prompt,
             input=messages,
             reasoning={"effort": "none"},
             max_output_tokens=1200,
