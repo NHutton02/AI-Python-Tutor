@@ -3,7 +3,7 @@
 - [x] Environment setup
 - [x] Define tutor scope
 - [x] LLM selection and API integration
-- [ ] Prototype interaction
+- [x] Prototype interaction
 - [ ] Implement tutoring modules
 - [ ] Tokenization and performance analysis
 - [ ] System evaluation
