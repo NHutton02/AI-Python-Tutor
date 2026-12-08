@@ -7,9 +7,9 @@
 - [x] Implement tutoring modules
 - [x] Tokenization and performance analysis
 - [x] System evaluation
-- [ ] User interface
-- [ ] Final report
-- [ ] Video demonstration
+- [x] User interface
+- [x] Final report
+- [x] Video demonstration
 
 ## Technologies
 
