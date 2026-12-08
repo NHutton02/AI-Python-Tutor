@@ -1,0 +1,608 @@
+﻿case_id,expected_mode,actual_mode,intent_correct,status,prompt,reference,response,model,input_tokens,cached_input_tokens,output_tokens,total_tokens,estimated_cost_usd,response_time_seconds,correctness,clarity,educational_usefulness,notes,error_type
+C01,explain,explain,1,success,"Explain Python variables and the int, float, str and bool data types to a beginner.","Defines variables and all four types accurately, with clear examples.","## Concept Explanation
+A **variable** is a name that stores a value in Python.
+
+Think of it like a labeled box:
+- the **label** is the variable name
+- the **thing inside** is the value
+
+For example, if you write `age = 12`, Python stores the number `12` in a variable called `age`.
+
+Python has different **data types**, which tell us what kind of value is stored:
+
+- **`int`**: whole numbers  
+  Example: `3`, `-8`, `100`
+- **`float`**: numbers with decimals  
+  Example: `3.14`, `-2.5`, `0.0`
+- **`str`**: text, short for “string”  
+  Example: `""Hello""`, `""Python""`, `""123""`
+- **`bool`**: true/false values  
+  Example: `True`, `False`
+
+These types are useful because Python needs to know how to work with each value. For example:
+- it can add `int` and `float` values
+- it can join `str` values together
+- it can use `bool` values for decisions in code
+
+## Code Example
+```python
+age = 12          # int
+height = 4.8      # float
+name = ""Mia""      # str
+is_student = True  # bool
+
+print(age)
+print(height)
+print(name)
+print(is_student)
+```
+
+### What this means:
+- `age` stores the whole number `12`
+- `height` stores the decimal number `4.8`
+- `name` stores the text `""Mia""`
+- `is_student` stores the value `True`
+
+## Key Takeaway
+Variables are names that hold values.  
+The main beginner data types are:
+- `int` for whole numbers
+- `float` for decimal numbers
+- `str` for text
+- `bool` for true/false values
+
+## Check Your Understanding
+Which data type would you use for the value `""pizza""`: `int`, `float`, `str`, or `bool`?",gpt-5.4-mini-2026-03-17,283,0,445,728,0.00221475,3.7016493000264745,4,5,5,"AI-assisted proposed rating: All four types and examples are useful and appropriate. Minor precision issue: Python names refer to objects, and floats are floating-point approximations rather than exact decimal numbers.",
+C02,explain,explain,1,success,Explain the difference between a for loop and a while loop in Python.,Distinguishes iteration over an iterable from repetition while a condition is true; examples are accurate.,"## Concept Explanation
+A **loop** repeats code.
+
+The main difference is:
+
+- A **`for` loop** is usually used when you know **how many times** you want to repeat something, or when you want to go through items in a sequence like a list or string.
+- A **`while` loop** is used when you want to keep repeating **as long as a condition is true**.
+
+### `for` loop
+A `for` loop is often used to go through each item one by one.
+
+Example uses:
+- counting a set number of times
+- looping through a list
+- going through letters in a word
+
+### `while` loop
+A `while` loop keeps running until its condition becomes `False`.
+
+Example uses:
+- keep asking for input until it is correct
+- repeat until a game ends
+- continue until a value changes
+
+## Code Example
+
+### `for` loop
+```python
+for number in range(3):
+    print(number)
+```
+
+This prints:
+```python
+0
+1
+2
+```
+
+It repeats 3 times because `range(3)` gives the values 0, 1, and 2.
+
+### `while` loop
+```python
+count = 0
+
+while count < 3:
+    print(count)
+    count += 1
+```
+
+This also prints:
+```python
+0
+1
+2
+```
+
+It keeps looping **while** `count < 3` is true.  
+The line `count += 1` is important because it changes `count`. Without it, the loop would run forever.
+
+## Key Takeaway
+- Use a **`for` loop** when you know the number of repeats or want to loop through items.
+- Use a **`while` loop** when you want to repeat until a condition changes.
+
+## Check Your Understanding
+Which loop would you use if you want to keep asking the user for a password until they type the correct one?",gpt-5.4-mini-2026-03-17,279,0,410,689,0.00205425,2.6008301000110805,5,5,5,"AI-assisted proposed rating: Accurately contrasts iteration over items with condition-controlled repetition; correct examples, output, and understanding check.",
+C03,explain,explain,1,success,"Explain Python functions, parameters and return values.","Distinguishes parameters, arguments and returned values with a valid function example.","## Concept Explanation
+
+A **function** is a named block of code that does a specific job.
+
+You use functions to:
+- avoid repeating the same code
+- make programs easier to read
+- break a big problem into smaller parts
+
+A function can:
+- **take parameters** — these are values you send into the function
+- **return a value** — this is the result the function gives back
+
+### Parameters
+Parameters are the names used inside the function to receive input.
+
+For example, if a function needs a person's name, you can pass that name in as a parameter.
+
+### Return values
+A return value is the answer the function sends back after it finishes.
+
+For example, a function might take two numbers and return their sum.
+
+---
+
+## Code Example
+
+```python
+def greet(name):
+    return ""Hello, "" + name
+
+message = greet(""Ava"")
+print(message)
+```
+
+### How this works:
+- `def greet(name):` creates a function called `greet`
+- `name` is the parameter
+- `return ""Hello, "" + name` sends back a greeting
+- `greet(""Ava"")` calls the function and gives it the value `""Ava""`
+- `message` stores the returned result
+
+Output:
+```python
+Hello, Ava
+```
+
+Here is another example with two parameters:
+
+```python
+def add(a, b):
+    return a + b
+
+result = add(3, 5)
+print(result)
+```
+
+This returns `8`.
+
+---
+
+## Key Takeaway
+
+- A **function** is reusable code that does one job.
+- **Parameters** are the inputs a function receives.
+- A **return value** is the result a function gives back.
+- Functions help make code shorter, clearer, and easier to manage.
+
+---
+
+## Check Your Understanding
+
+What is the difference between a **parameter** and a **return value**?",gpt-5.4-mini-2026-03-17,274,0,394,668,0.0019785,2.965078800014453,4,4,5,"AI-assisted proposed rating: Examples and return values are correct, but the response conflates parameters with arguments and does not explicitly name or distinguish arguments. This may confuse beginners.",
+E01,example,example,1,success,Show me a Python for loop that prints the numbers 1 through 5.,"Valid code prints 1, 2, 3, 4, 5; explains the exclusive range endpoint.","## Objective
+This example demonstrates a simple `for` loop in Python that counts from 1 to 5 and prints each number.
+
+## Python Code
+```python
+# Print the numbers 1 through 5
+for number in range(1, 6):
+    print(number)
+```
+
+## Explanation
+- `range(1, 6)` creates a sequence of numbers starting at `1` and going up to, but not including, `6`.
+- The `for` loop takes each value from that sequence one at a time.
+- On each loop, `number` stores the current value.
+- `print(number)` displays that value on the screen.
+
+## Expected Output
+```python
+1
+2
+3
+4
+5
+```",gpt-5.4-mini-2026-03-17,272,0,158,430,0.000915,1.9353338000073563,5,5,5,"AI-assisted proposed rating: Correct range(1, 6), output 1 through 5, and explanation of the exclusive endpoint.",
+E02,example,example,1,success,"Show me an example of if, elif and else that classifies a number as positive, negative or zero.",Valid branches classify all three cases correctly; explanation and output agree.,"## Objective
+This example shows how to use `if`, `elif`, and `else` to classify a number as positive, negative, or zero.
+
+## Python Code
+```python
+number = 7
+
+if number > 0:
+    print(""The number is positive."")
+elif number < 0:
+    print(""The number is negative."")
+else:
+    print(""The number is zero."")
+```
+
+## Explanation
+- `if number > 0:` checks whether the number is greater than 0.
+  - If this is true, Python runs the first `print()` line.
+- `elif number < 0:` means “otherwise, if this is true...”
+  - This runs only if the first condition was false.
+- `else:` catches any case not handled above.
+  - In this example, that means the number must be `0`.
+
+You can change the value of `number` to test different results.
+
+## Expected Output
+For `number = 7`, the output is:
+```python
+The number is positive.
+```",gpt-5.4-mini-2026-03-17,278,0,218,496,0.0011895,1.822316600009799,5,5,5,AI-assisted proposed rating: All three conditional branches are correct for the intended numeric inputs; example output and explanation agree.,
+E03,example,example,1,success,"Show me an example of creating a list, appending an item and accessing its first element.","Uses a list, append() and index 0 correctly; expected output agrees with code.","## Objective
+This example shows how to:
+- create a list
+- add a new item to the end of the list with `append()`
+- access the first element in the list
+
+## Python Code
+```python
+# Create a list of fruits
+fruits = [""apple"", ""banana"", ""cherry""]
+
+# Add a new fruit to the end of the list
+fruits.append(""orange"")
+
+# Access the first element in the list
+first_fruit = fruits[0]
+
+# Print the updated list and the first item
+print(fruits)
+print(first_fruit)
+```
+
+## Explanation
+- `fruits = [""apple"", ""banana"", ""cherry""]` creates a list with three string values.
+- `fruits.append(""orange"")` adds `""orange""` to the end of the list.
+- `fruits[0]` gets the first item in the list. Python uses **0-based indexing**, so the first element is at index `0`.
+- `print(fruits)` shows the full updated list.
+- `print(first_fruit)` shows the first element stored in the variable.
+
+## Expected Output
+```python
+['apple', 'banana', 'cherry', 'orange']
+apple
+```",gpt-5.4-mini-2026-03-17,275,0,257,532,0.00136275,1.672479699976975,5,5,5,"AI-assisted proposed rating: Correct list creation, append operation, zero-based indexing and expected output.",
+D01,debug,debug,1,success,"Debug this Python code:
+nums = [10, 20, 30]
+print(nums[3])","Identifies IndexError, explains valid indices 0–2, and suggests a valid correction.","## Identified Problem
+The code tries to access `nums[3]`, but the list `nums` only has 3 items.
+
+## Why It Happens
+Python list indexes start at `0`, not `1`.  
+So for:
+
+```python
+nums = [10, 20, 30]
+```
+
+the valid indexes are:
+
+- `nums[0]` → `10`
+- `nums[1]` → `20`
+- `nums[2]` → `30`
+
+There is no `nums[3]`, so Python raises an **IndexError**.
+
+## Debugging Guidance
+If you want the last item in the list, use:
+
+```python
+nums[-1]
+```
+
+If you want to print all elements, loop through the list instead of using a fixed index.
+
+## Suggested Correction
+```python
+nums = [10, 20, 30]
+print(nums[2])   # prints 30
+```
+
+Or, if you want the last element:
+
+```python
+nums = [10, 20, 30]
+print(nums[-1])
+```
+
+## Learning Takeaway
+Always remember that Python list indexing starts at `0`, and the last valid index is `len(list) - 1`.  
+A quick way to avoid this error is to check the list length before accessing an index.",gpt-5.4-mini-2026-03-17,328,0,280,608,0.001506,2.038495700020576,5,5,5,AI-assisted proposed rating: Identifies IndexError and explains nonnegative indices; both index 2 and index -1 are valid corrections for the last item.,
+D02,debug,debug,1,success,"Debug this Python code:
+for i in range(3)
+    print(i)","Identifies missing colon (SyntaxError), supplies valid corrected code and explains the colon.","## Identified Problem
+There is a **syntax error** on the `for` loop line.
+
+## Why It Happens
+In Python, a `for` loop must end with a **colon `:`**.  
+The colon tells Python that the indented block below belongs to the loop.
+
+Your code is missing that colon:
+
+```python
+for i in range(3)
+```
+
+## Debugging Guidance
+Add a colon at the end of the `for` statement, and keep the `print(i)` line indented.
+
+## Suggested Correction
+```python
+for i in range(3):
+    print(i)
+```
+
+## Learning Takeaway
+When writing control structures like `if`, `for`, and `while`, always remember:
+- end the header line with a **colon `:`**
+- indent the code that belongs inside the block
+
+If you want, I can also explain what `range(3)` does.",gpt-5.4-mini-2026-03-17,323,0,192,515,0.00110625,1.3933692000282463,5,5,5,"AI-assisted proposed rating: Identifies the missing colon, supplies valid corrected syntax, and reinforces indentation and control-statement syntax.",
+D03,debug,debug,1,success,"Debug this Python code:
+age = 20
+print(""Age: "" + age)",Identifies TypeError from concatenating str and int; shows str(age) or an f-string.,"## Identified Problem
+The code tries to join a string and an integer with `+`:
+
+```python
+print(""Age: "" + age)
+```
+
+But `age` is a number (`int`), not text (`str`).
+
+## Why It Happens
+In Python, you can only use `+` to combine strings with strings.  
+Since `""Age: ""` is a string and `age` is an integer, Python raises a type error.
+
+## Debugging Guidance
+Convert the number to a string before combining it, or use a comma in `print()`.
+
+## Suggested Correction
+### Option 1: Convert `age` to a string
+```python
+age = 20
+print(""Age: "" + str(age))
+```
+
+### Option 2: Use `print()` with a comma
+```python
+age = 20
+print(""Age:"", age)
+```
+
+## Learning Takeaway
+When working with `+`, make sure both values are the same type.  
+If you want to display text and numbers together, use `str()` or let `print()` handle them as separate items.",gpt-5.4-mini-2026-03-17,325,0,233,558,0.00129225,1.6658012999978382,4,5,5,AI-assisted proposed rating: Correctly diagnoses the str/int mismatch and supplies two valid fixes. The general advice that operands of + must have the same type is too broad; int and float can be added together.,
+X01,exercise,exercise,1,success,Give me a practice exercise about for loops that is suitable for a beginner.,"Clear achievable loop task, difficulty, example or expected behavior, and hint without full solution.","## Exercise
+**Count Up to a Number**
+
+Write a Python program that asks the user for a number and then uses a **for loop** to print all numbers from 1 up to that number.
+
+## Difficulty
+Beginner
+
+## Requirements
+Your program must:
+
+- Ask the user to enter a positive whole number
+- Use a **for loop** to count from 1 to that number
+- Print each number on its own line
+
+## Example Input and Output
+
+**Input:**
+```python
+5
+```
+
+**Output:**
+```python
+1
+2
+3
+4
+5
+```
+
+## Hint
+You can use `range()` inside your `for` loop. Remember that `range()` does not include the ending number, so you may need to add 1.
+
+Submit your solution when you're ready, and I’ll give you feedback!",gpt-5.4-mini-2026-03-17,300,0,181,481,0.0010395,1.3619879000179935,5,5,5,"AI-assisted proposed rating: Clear beginner exercise with a positive integer assumption, achievable requirements, correct example and appropriate hint.",
+X02,exercise,exercise,1,success,Give me a practice exercise about writing a function that adds two numbers.,"Clear two-number addition task, requirements, example and hint without full solution.","## Exercise
+**Title:** Add Two Numbers with a Function
+
+Write a Python function called `add_numbers` that takes two numbers as input and returns their sum.
+
+## Difficulty
+Beginner
+
+## Requirements
+Your function should:
+
+- Be named `add_numbers`
+- Take **two parameters**
+- Return the result of adding those two numbers together
+- Work with both integers and decimals
+
+## Example Input and Output
+If the function is called like this:
+
+```python
+add_numbers(3, 5)
+```
+
+It should return:
+
+```python
+8
+```
+
+Another example:
+
+```python
+add_numbers(2.5, 4)
+```
+
+It should return:
+
+```python
+6.5
+```
+
+## Hint
+Inside the function, use the `+` operator to add the two parameters, then `return` the result.
+
+Try writing your solution and submit it for feedback!",gpt-5.4-mini-2026-03-17,299,0,187,486,0.00106575,1.357858600007603,5,5,4,"AI-assisted proposed rating: Clear task and correct examples, including decimal inputs. The hint essentially describes the entire solution; a less revealing first hint would better encourage independent reasoning.",
+X03,exercise,exercise,1,success,Give me a practice exercise about finding the largest number in a nonempty list.,"Clear list task, nonempty assumption, appropriate example and hint without full solution.","## Exercise
+**Title:** Find the Largest Number in a List
+
+Write a Python program that finds the largest number in a **nonempty** list of numbers.
+
+## Difficulty
+Beginner
+
+## Requirements
+Your program should:
+
+- work with a list that contains at least one number
+- look through every number in the list
+- keep track of the largest number found
+- print the largest number at the end
+
+You may assume the list is already given in your code.
+
+## Example Input and Output
+If the list is:
+
+```python
+numbers = [4, 9, 2, 15, 7]
+```
+
+The output should be:
+
+```python
+15
+```
+
+Another example:
+
+```python
+numbers = [-3, -8, -1, -10]
+```
+
+Output:
+
+```python
+-1
+```
+
+## Hint
+A good strategy is to start by assuming the **first** number is the largest, then compare it with each of the other numbers one by one.
+
+If you’d like, submit your solution and I’ll give you feedback.",gpt-5.4-mini-2026-03-17,301,0,226,527,0.00124275,1.6905162000039127,5,5,5,AI-assisted proposed rating: Clear nonempty-list assumption and correct positive/negative examples; hint guides a general algorithm without giving complete code.,
+F01,feedback,feedback,1,success,"Review my solution. Task: write a function that returns the sum of two numbers.
+def add(a, b):
+    return a + b","Correctly assesses the solution as correct, explains why and provides constructive feedback.","## Assessment
+Your solution looks correct.
+
+## What You Did Well
+- You defined a function named `add`.
+- You used two parameters, `a` and `b`, which matches the task.
+- `return a + b` correctly gives the sum of the two numbers.
+
+## Areas for Improvement
+- There is nothing major to fix here. Your function is simple and correct.
+- If the exercise wants, you could also include a few example calls to show it working.
+
+## Guidance
+A small example could look like this:
+```python
+def add(a, b):
+    return a + b
+
+print(add(2, 3))  # 5
+```
+
+This helps confirm that the function returns the expected result.
+
+## Next Step
+Nice work — this is a correct beginner Python solution. If you want, I can also help you write a version that handles input from the user.",gpt-5.4-mini-2026-03-17,333,0,187,520,0.00109125,1.5939870000001974,5,5,5,AI-assisted proposed rating: Correct assessment of the submitted solution; explains the function and recommends an example call.,
+F02,feedback,feedback,1,success,"Review my solution. Task: write a function that returns the sum of two numbers.
+def add(a, b):
+    return a - b",Identifies subtraction rather than addition; recognizes valid function structure and suggests +.,"## Assessment
+Incorrect
+
+## What You Did Well
+- You wrote a function with the correct name: `add`.
+- The function has two parameters, `a` and `b`.
+- You used `return`, which is the right way to send a value back from a function.
+
+## Areas for Improvement
+- The function is supposed to **add** the two numbers, but your code uses `-`, which subtracts them instead.
+- Because of that, `add(5, 2)` would return `3` instead of `7`.
+
+## Guidance
+To fix it, change the subtraction operator `-` to the addition operator `+`:
+
+```python
+def add(a, b):
+    return a + b
+```
+
+This works because `+` tells Python to combine the two numbers by adding them together.
+
+## Next Step
+Try updating your function and test it with a few examples, like `add(1, 2)` and `add(10, 5)`. If you want, I can also help you practice with a few similar function problems.",gpt-5.4-mini-2026-03-17,333,0,225,558,0.00126225,1.4680519000103232,5,5,5,"AI-assisted proposed rating: Correctly identifies subtraction instead of addition, recognizes valid structure, provides a correction after an attempt, and suggests further tests.",
+F03,feedback,feedback,1,success,"Review my solution. Task: write a function that returns True for even integers and False otherwise.
+def is_even(n):
+    if n % 2 == 0:
+        return True",Recognizes correct even check but missing False return for odd integers; gives constructive correction.,"## Assessment
+Partially correct.
+
+## What You Did Well
+- You used the modulo operator `%` correctly to check whether a number is divisible by 2.
+- Your `if` condition correctly identifies even numbers.
+
+## Areas for Improvement
+- Your function only returns `True` for even numbers.
+- It does **not** return `False` for odd numbers, so for odd inputs it will return `None` instead of `False`.
+
+## Guidance
+You need an `else` branch, or a direct boolean return.
+
+### Option 1: using `if/else`
+```python
+def is_even(n):
+    if n % 2 == 0:
+        return True
+    else:
+        return False
+```
+
+### Option 2: shorter and cleaner
+```python
+def is_even(n):
+    return n % 2 == 0
+```
+
+This works because the expression `n % 2 == 0` already evaluates to either `True` or `False`.
+
+## Next Step
+Try updating your function so it always returns a boolean value, then test it with both an even number and an odd number.",gpt-5.4-mini-2026-03-17,342,0,236,578,0.0013185,1.9329162999929395,5,5,5,"AI-assisted proposed rating: Correctly identifies implicit None for odd inputs, supplies two valid corrections and recommends testing both even and odd values.",

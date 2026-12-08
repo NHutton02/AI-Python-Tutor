@@ -1,0 +1,30 @@
+AI Python Tutor — Formal evaluation summary
+Ratings: AI-assisted proposed scores; student review/approval required.
+Cases recorded: 15/15
+Successful requests: 15/15
+Failed requests: 0
+Responses with proposed ratings: 15/15
+Intent accuracy: 15/15 (100.0%)
+
+Mode           Rated   Correctness   Clarity   Usefulness
+explain            3          4.33      4.67         5.00
+example            3          5.00      5.00         5.00
+debug              3          4.67      5.00         5.00
+exercise           3          5.00      5.00         4.67
+feedback           3          5.00      5.00         5.00
+overall           15          4.80      4.93         4.93
+
+Quality points: 220/225 (97.78%; proposed ratings)
+Overall mean quality rating: 4.89/5
+
+Performance (15 successful requests):
+Response time (seconds): average=1.947, total=29.201, n=15
+Input tokens: average=303.00, total=4545.00, n=15
+Cached input tokens: average=0.00, total=0.00, n=15
+Output tokens: average=255.27, total=3829.00, n=15
+Total tokens: average=558.27, total=8374.00, n=15
+Estimated cost (USD): average=0.00137595, total=0.02063925, n=15
+
+Cost excludes unrecorded/failed requests and is not a billing statement.
+All 15 records used gpt-5.4-mini-2026-03-17.
+The rubric scores are AI-assisted and not independent human ratings.

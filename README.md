@@ -6,7 +6,7 @@
 - [x] Prototype interaction
 - [x] Implement tutoring modules
 - [x] Tokenization and performance analysis
-- [ ] System evaluation
+- [x] System evaluation
 - [ ] User interface
 - [ ] Final report
 - [ ] Video demonstration
