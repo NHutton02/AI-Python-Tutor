@@ -23,3 +23,5 @@ Thumbs.db
 .coverage
 htmlcov/
 
+# Generated development performance logs
+evaluation/usage_log.csv

@@ -5,7 +5,7 @@
 - [x] LLM selection and API integration
 - [x] Prototype interaction
 - [x] Implement tutoring modules
-- [ ] Tokenization and performance analysis
+- [x] Tokenization and performance analysis
 - [ ] System evaluation
 - [ ] User interface
 - [ ] Final report
@@ -34,3 +34,29 @@ and response time reporting.
 ## Running Automated Tests
 
 python -m pytest -v
+
+## Tokenization Demonstration
+
+Run:
+
+python tokenize_demo.py
+
+The demonstration displays how natural language and
+Python code are converted into numerical token IDs.
+
+## Performance Metrics
+
+The application reports:
+
+- Input tokens
+- Cached input tokens
+- Output tokens
+- Total tokens
+- Estimated API cost
+- Response time
+
+Successful terminal interactions are recorded in
+evaluation/usage_log.csv.
+
+Cost estimates are based on GPT-5.4 mini standard
+API pricing.
