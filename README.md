@@ -60,3 +60,26 @@ evaluation/usage_log.csv.
 
 Cost estimates are based on GPT-5.4 mini standard
 API pricing.
+## Graphical User Interface
+
+The AI Python Tutor includes a Streamlit-based web interface.
+
+To launch the application:
+
+python -m streamlit run app.py --server.address 127.0.0.1
+
+The interface supports:
+
+- Interactive conversations
+- Automatic intent detection
+- Manual tutoring module selection
+- Multiline Python code submissions
+- Formatted code examples
+- Session-based conversation history
+- Individual response performance metrics
+- Cumulative session statistics
+- Estimated API costs
+- Conversation reset
+
+Both the terminal and graphical interfaces share the
+same underlying tutoring implementation.
